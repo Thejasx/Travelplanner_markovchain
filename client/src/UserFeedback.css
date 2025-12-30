@@ -1,0 +1,66 @@
+.feedback-container {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+  
+  .feedback-container h2 {
+    color: #333;
+    margin-bottom: 15px;
+  }
+  
+  .feedback-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .feedback-form label {
+    font-size: 16px;
+    font-weight: bold;
+  }
+  
+  .feedback-form select,
+  .feedback-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+  }
+  
+  .submit-btn {
+    padding: 10px 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+  }
+  
+  .submit-btn:hover {
+    background-color: #0056b3;
+  }
+  
+  .thank-you {
+    text-align: center;
+  }
+  
+  .thank-you h3 {
+    color: #28a745;
+  }
+  
+  .thank-you p {
+    margin: 5px 0;
+    font-size: 16px;
+  }
+  .feedback-form textarea {
+    resize: none;
+    width: 95%;
+  }

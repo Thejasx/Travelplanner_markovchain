@@ -1,0 +1,450 @@
+body{
+    margin: 0;
+  }
+  
+  .homeimages {
+    margin: 0;
+    background-image: url(".assets/images/pexels-photo-1158106.jpeg");
+    height: 600px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    transition: 5s;
+  
+    animation-name:  animate;
+    animation-direction:alternate-reverse ;
+    animation-duration:15s ;
+    animation-fill-mode: forwards;
+    animation-iteration-count: infinite;
+    animation-play-state: running;
+    animation-timing-function: ease-in-out;
+    border-bottom-left-radius: 600px 150px ; 
+    border-bottom-right-radius: 600px 150px ; 
+    overflow: hidden;
+  }
+  
+  @keyframes animate{
+    0%{
+        background-image: url("./images/32143bf64ff46d94b4a8f9a81cec176f.jpg");
+    }
+    20%{
+        background-image: url("./images/e081c025a0553b1186873df3f5b9bcae.jpg");
+    }
+    40%{
+        background-image: url("./images/pexels-photo-1158106.jpeg");
+    }
+    80%{
+        background-image: url("./images/842534-kashmir-wallpaper-1920x1080-pc.jpg");
+    }
+    100%{
+        background-image: url("./images/shutterstock_2044050407-scaled.avif");
+    }
+  }
+  
+  form {
+    text-align: right;
+  }
+  .container {
+    background-color: white;
+    width: 80%;
+    max-width: 1000px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    position: relative;
+    top: -100px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+  
+  .container h1 {
+    font-size: 24px; /* Increased font size for better visibility */
+    margin-bottom: 20px;
+    text-align: center; /* Center-align the heading */
+  }
+  
+  .input-group-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px; /* Increased gap for better spacing */
+    margin-bottom: 20px;
+  }
+  
+  .input-group {
+    flex: 1; /* Ensures both inputs take equal space */
+  }
+  
+  .input-group label {
+    margin-bottom: 5px;
+    font-size: 14px;
+    display: block; /* Ensures labels are on their own line */
+  }
+  
+  .input-group input {
+    width: 100%; /* Inputs will fill their container */
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Ensures padding doesn't affect input size */
+  }
+  
+  .search-button {
+    display: block; /* Makes the button a block element */
+    width: 100%; /* Full-width button for easy access */
+    background-color: #5863da;
+    color: white;
+    padding: 10px;
+    font-size: 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    text-align: center;
+  }
+  
+  .search-button:hover {
+    background-color: #87b8f9;
+  }
+  .packages{
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding-top: 0px;
+  }
+  h1{
+    font-size: 36px;
+    font-weight: 600;
+  }
+  p{
+    color: #777;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 22px;
+    padding: 10px;
+  }
+  
+  .row {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; /* Allows wrapping for better responsiveness */
+    margin-top: 5%; /* Similar margin adjustment */
+  }
+  
+  .packages-col {
+    width: 300px; /* Fixed width for consistent card size */
+    background: #eaedefd5;
+    border-radius: 8px; /* Adjusted for consistency with card style */
+    overflow: hidden; /* Ensures content doesn't spill outside the card */
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.2);
+    margin: 20px; /* Spacing between cards */
+    text-align: center; /* Centers the content */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth transition for hover effects */
+  }
+  
+  .packages-col:hover {
+    transform: scale(1.05); /* Slightly enlarge the card on hover */
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3); /* Add a deeper shadow effect */
+  }
+  
+  .packages-col img {
+    width: 100%; /* Ensures the image spans the full width of the card */
+    height: auto; /* Maintains the aspect ratio */
+    border-radius: 8px 8px 0 0; /* Rounds only the top corners for a modern look */
+    display: block; /* Removes extra inline spacing below the image */
+  }
+  
+  .packages-col h3 {
+    font-size: 28px; /* Larger and consistent with the card header */
+    font-weight: 600;
+    margin: 16px 0; /* Added spacing for better alignment */
+  }
+  
+  .packages-col p {
+    color: #666; /* Matches the card description color */
+    font-size: 15px; /* Matches the card font size */
+    line-height: 1.3; /* Better readability */
+    padding: 0 12px; /* Padding for better spacing within the card */
+  }
+  
+  .packages-col .btn {
+    display: inline-block;
+    padding: 8px 16px; /* Consistent button padding */
+    background-color: #333; /* Matches the card button color */
+    text-decoration: none;
+    border-radius: 4px;
+    margin-top: 16px; /* Added spacing above the button */
+    color: #fff;
+  }
+  
+  .packages-col .btn:hover {
+    background-color: #555; /* Matches the button hover color in the card style */
+  }
+  
+  
+  .footer{
+    width: 100%;
+    text-align: center;
+    padding: 1rem 0;
+    background-color:#b8bec2d5;
+    margin-top: 2rem;
+    
+  
+  }  
+  
+  .footer h4{
+    margin-bottom: 25px;
+    margin-top: 20px;
+    font-weight: 600;
+  
+  }
+  
+  .icons .fa-facebook {
+    color:#3936f4;
+    margin: 0 13px;
+    cursor: pointer;
+    padding: 18px 0;
+  }
+  
+  .icons .fa-instagram {
+    color:#f43698;
+    margin: 0 13px;
+    cursor: pointer;
+    padding: 18px 0;
+  }
+  
+  .icons .fa-linkedin {
+    color:#3252f7;
+    margin: 0 13px;
+    cursor: pointer;
+    padding: 18px 0;
+  }
+  
+  .icons .fa-google {
+    color:#f44336;
+    margin: 0 13px;
+    cursor: pointer;
+    padding: 18px 0;
+  }
+  
+  
+  
+  
+  .fa-heart{
+    color:#f44336;
+  
+  }
+  
+  .base {
+    background: #141c17;
+    text-align: center;
+    width: 100%;
+    padding:0px;
+    
+  }
+  
+  .card-container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 100px;
+  }
+  
+  .card {
+    width: 300px;
+    background-color:#eaedefd5;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.2);
+    margin: 20px;
+    text-align: center; /* Optional: to center-align content */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth transition effect */
+    
+    
+  }
+  
+  .card:hover {
+    transform: scale(1.05); /* Slightly enlarge the card */
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3); /* Add a deeper shadow */
+  }
+  
+  .card-content .btn:hover {
+    background-color: #555; /* Change the button background color on hover */
+  }
+  
+  .card > img {
+    width: 100%; /* Make the image fit the width of the card */
+    height: auto; /* Maintain the aspect ratio */
+    display: block; /* Remove any extra space below the image */
+  }
+  
+  .card-content{
+    padding: 16px;
+  
+  
+  }
+  
+  .card-content h5{
+    font-size: 28px;
+    margin-bottom: 8px;
+  
+  }
+  
+  .card-content p{
+    color: #666;
+    font-size: 15px;
+    line-height: 1.3;
+  }
+  
+  .card-content .btn{
+    display: inline-block;
+    padding: 8px 16px;
+    background-color: #333;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-top: 16px;
+    color: #fff;
+  }
+  
+  .topplan{
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding-top: 0px;
+  }
+  
+  .packages-col .btn{
+    display: inline-block;
+    padding: 8px 16px;
+    background-color: #333;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-top: 16px;
+    color: #fff;
+  }
+  
+  .acc{
+    display: flex;
+    align-items: center;
+    padding: 20px;
+  
+  }
+  
+  nav{
+    flex: 1;
+    text-align: right;
+  } 
+  
+  nav ul{
+    display: inline-block;
+    list-style-type: none;
+  }
+  
+  nav ul li{
+    display: inline-block;
+    margin-right: 20px;
+  
+  }
+  
+  a{
+    text-decoration: none;
+    color: #f3eded;
+  
+  }
+  p{
+    color: #555;
+  }
+  
+  .homeimages .btnLogin-popup {
+    width: 40px; /* Reduced size for the circle */
+    height: 40px; /* Reduced size for the circle */
+    border-radius: 50%; /* Make it circular */
+    display: inline-block; /* Ensure proper inline rendering */
+    text-align: center; /* Center align text */
+    line-height: 40px; /* Vertically align text */
+    box-sizing: border-box; /* Include padding/border in dimensions */
+    border: 1px solid white(0,0,0,0.4); /* Add white border */
+    font-size: 12px; /* Adjust text size for smaller circle */
+    font-weight: bold; /* Make text more visible */
+    color: #f5ecec; /* Keep the text color consistent */
+    background: transparent; /* Keep background as defined */
+    cursor: pointer; /* Maintain pointer cursor */
+    transition: 0.3s; /* Smooth transition for hover effects */
+  }
+  
+  .homeimages .btnLogin-popup:hover {
+    background-color: #ffffff(0,0,0,0.2); /* Add hover effect if desired */
+    color: #000; /* Change text color on hover */
+  }
+  
+  
+  
+  .homeimages .btnLogin-popup:hover{
+    background: #fff;
+    color: #162938;
+  
+  }
+  
+  .login {
+    font-family: Arial, sans-serif;
+    background: url("C:/Users/user/Downloads/e081c025a0553b1186873df3f5b9bcae.jpg") no-repeat center center/cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .login-container {
+      background-color: rgba(255, 255, 255, 0.4);
+      padding: 20px 50px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+      width: 100%;
+      max-width: 400px;
+  }
+  
+  .login-container h1 {
+      text-align: center;
+      margin-bottom: 20px;
+  }
+  
+  .login-container form {
+      display: flex;
+      flex-direction: column;
+  }
+  
+  .login-container form input {
+      margin-bottom: 15px;
+      padding: 10px;
+      font-size: 16px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+  }
+  
+  .login-container form button {
+      padding: 10px;
+      font-size: 16px;
+      background-color: #f0883d;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+  }
+  
+  .login-container form button:hover {
+      background-color: #e43201;
+  }
+  
+  .login-container .register {
+      text-align: center;
+      margin-top: 10px;
+  }
+  
+  .login-container .register a {
+      color: #ff5e00;
+      text-decoration: none;
+  }
+  
+  .login-container .register a:hover {
+      text-decoration: underline;
+  }
+  
